@@ -3,318 +3,300 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Ardiant Utomo - Senior Software Engineer & Technical Lead. Building scalable systems with Python, Node.js, Laravel & cloud-native tech.">
+    <meta name="description" content="Ardiant Utomo, senior software engineer and technical lead in Tangerang, Indonesia. 6+ years shipping and owning production web systems.">
+    <meta name="color-scheme" content="dark">
     <title>Ardiant Utomo | Senior Software Engineer & Technical Lead</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
-    <div class="loader se-pre-con" aria-hidden="true"></div>
+    <a href="#main" class="skip-link">Skip to content</a>
 
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#home" class="nav-logo">AU</a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main">
+            <a href="#home" class="nav-name">Ardiant Utomo</a>
+            <ul class="nav-links">
+                <li><a href="#impact">Impact</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#products">Products</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="hero full-page" id="home">
-            <div class="hero-bg"></div>
-            <div class="hero-content container">
-                <p class="hero-greeting">Hello, I'm</p>
-                <h1 class="hero-title">Ardiant Utomo</h1>
-                <p class="hero-role">
-                    <span class="txt-rotate" data-period="2000" data-rotate='["Senior Software Engineer.", "Technical Lead.", "Backend & API builder.", "Team mentor."]'></span>
+    <main id="main">
+        <section class="container hero" id="home">
+            <div class="hero-text">
+                <h1>Ardiant Utomo</h1>
+                <p class="hero-role">Senior software engineer and technical lead</p>
+                <p class="hero-summary">I have spent 6+ years shipping and owning production web systems. I write production code with AI coding agents every day, and put equal effort into the guardrails that stop fast output from becoming code nobody understands.</p>
+                <p class="hero-actions">
+                    <a href="mailto:ardiantutomo@gmail.com" class="button">Email me</a>
+                    <a href="#experience">See my experience</a>
                 </p>
-                <p class="hero-summary">Building scalable backend systems, mentoring teams, and shipping high-impact products. Python · Node.js · Laravel · AWS · MongoDB.</p>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                <p class="hero-location">Tangerang, Indonesia. Working remotely, GMT+7.</p>
+            </div>
+            <img src="images/avatar.jpg" alt="Portrait of Ardiant Utomo" class="hero-photo" width="814" height="970" fetchpriority="high">
+        </section>
+
+        <section class="section section-tinted" id="impact">
+            <div class="container">
+                <h2>Selected impact</h2>
+                <p class="section-intro">What was wrong, what I changed, and what came of it.</p>
+
+                <article class="case">
+                    <h3>Stabilising production for 800K+ users <span>Langaroo</span></h3>
+                    <dl>
+                        <div><dt>Before</dt><dd>Unstable production, with no shared release process or architecture rules.</dd></div>
+                        <div><dt>Change</dt><dd>Release management, architecture guidelines, and API, security and deployment standards. MongoDB schema, query and index work with MongoDB consultants.</dd></div>
+                        <div class="case-result"><dt>Result</dt><dd>Reliability up 40%, less downtime and faster release cycles.</dd></div>
+                    </dl>
+                </article>
+                <article class="case">
+                    <h3>Seed data drifting between environments <span>Jexapro</span></h3>
+                    <dl>
+                        <div><dt>Before</dt><dd>Edits to already-applied seeds caused recurring checksum failures in CI.</dd></div>
+                        <div><dt>Change</dt><dd>A checksum-guarded seed runner. Applied seeds are immutable, and every change ships as a new seed.</dd></div>
+                        <div class="case-result"><dt>Result</dt><dd>Data changes are reviewable and repeatable, and drift is caught before deploy.</dd></div>
+                    </dl>
+                </article>
+                <article class="case">
+                    <h3>AI agents working without context <span>Jexapro</span></h3>
+                    <dl>
+                        <div><dt>Before</dt><dd>Setup, database quirks and deploy rules were rediscovered every session.</dd></div>
+                        <div><dt>Change</dt><dd>AGENTS.md with setup, gotchas and module boundaries, plus a reusable Claude Code skill for a recurring porting task.</dd></div>
+                        <div class="case-result"><dt>Result</dt><dd>Agents start with the team's rules, and the recurring task follows one reviewed procedure.</dd></div>
+                    </dl>
+                </article>
+                <article class="case">
+                    <h3>Performance and maintenance load <span>Cinch.sg</span></h3>
+                    <dl>
+                        <div><dt>Before</dt><dd>No caching on key B2C services, with in-house auth and a third-party flag service to maintain.</dd></div>
+                        <div><dt>Change</dt><dd>Caching on key services. Clerk replaced in-house auth, and Vercel Flags replaced LaunchDarkly.</dd></div>
+                        <div class="case-result"><dt>Result</dt><dd>Lower infrastructure cost, faster responses and less code to maintain.</dd></div>
+                    </dl>
+                </article>
+
+                <div class="review">
+                    <h3>How I review AI output</h3>
+                    <p><strong>MongoDB queries at Langaroo.</strong> AI proposed rewrites and indexes for slow queries. I checked each one against the query plan and real data, and rejected changes that only looked faster or added indexes the write load could not afford.</p>
+                    <p><strong>PHP to Go at Cinch.sg.</strong> I treated the AI translation as a draft and reviewed it for behaviour the PHP relied on implicitly: loose typing, null handling and error paths. Whatever did not match was rewritten before release.</p>
                 </div>
-                <a href="#about" class="hero-scroll" aria-label="Scroll to about">
-                    <span class="hero-scroll-icon"></span>
-                </a>
             </div>
         </section>
 
-        <section class="section about-section" id="about">
+        <section class="section container" id="experience">
+            <h2>Experience</h2>
+
+            <article class="job">
+                <header>
+                    <h3>Jexapro</h3>
+                    <p>Software Engineer, part-time contract</p>
+                    <p class="job-date">09/2025 – Present</p>
+                </header>
+                <div>
+                    <p>Athlete recruiting and performance platform for a US client.</p>
+                    <ul>
+                        <li>Build and maintain an Express and Next.js SSR monolith on MySQL, deployed to staging, demo and production through GitHub Actions and Terraform.</li>
+                        <li>Own schema and data changes through 300+ Prisma migrations and 60+ versioned seeds, guarded by checksums.</li>
+                        <li>Ported a standalone public league site into the main app, with deterministic IDs so shared links survive reseeds.</li>
+                        <li>Fix production bugs at the shared root cause, and ship hotfixes as small, reviewable diffs.</li>
+                    </ul>
+                </div>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>Cinch.sg</h3>
+                    <p>Fullstack Software Engineer</p>
+                    <p class="job-date">03/2025 – Present</p>
+                </header>
+                <ul>
+                    <li>Migrated PHP services to Go with AI assistance, reviewing generated code for behaviour parity before release.</li>
+                    <li>Built B2B and B2C service APIs for partner integrations, including KYC onboarding through Sumsub.</li>
+                    <li>Secured card data in B2C flows with Very Good Security, keeping sensitive data out of our systems.</li>
+                    <li>Led delivery of order tracing across engineering, product and design, shipped on time.</li>
+                    <li>Improved homepage SEO and page speed, increasing organic traffic by 300%.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>Langaroo</h3>
+                    <p>Lead Backend Engineer, part-time</p>
+                    <p class="job-date">04/2024 – Present</p>
+                </header>
+                <ul>
+                    <li>Led a cross-functional team stabilising production systems for 800K+ users.</li>
+                    <li>Optimised MongoDB queries and indexes for peak traffic.</li>
+                    <li>Led migration of legacy backend code to a maintainable modern stack.</li>
+                    <li>Mentored junior engineers through code review and regular knowledge-sharing sessions.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>Love Bonito</h3>
+                    <p>Backend Developer</p>
+                    <p class="job-date">07/2024 – 11/2024</p>
+                </header>
+                <ul>
+                    <li>Maintained middleware between SAP, Magento, POS and internal services, and built the data API behind the chatbot.</li>
+                    <li>Refactored internal services, raised unit test coverage and reviewed teammates' code.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>Userdata Sdn. Bhd.</h3>
+                    <p>Software Engineer, project</p>
+                    <p class="job-date">01/2024 – 03/2025</p>
+                </header>
+                <ul>
+                    <li>Built a FastAPI service unifying several applications, and designed MySQL and MongoDB storage for AI-engine analytics.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>TVS Digital</h3>
+                    <p>Software Engineer</p>
+                    <p class="job-date">07/2023 – 07/2024</p>
+                </header>
+                <ul>
+                    <li>Led a cross-functional team building a fintech product integrated with existing systems.</li>
+                    <li>Resolved architectural bottlenecks, mentored engineers, ran code reviews and set test plans with QA.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>GDP Labs</h3>
+                    <p>Senior Software Development Engineer</p>
+                    <p class="job-date">11/2021 – 07/2023</p>
+                </header>
+                <ul>
+                    <li>Built and maintained the backend of a blockchain flight-insurance product with Node.js, NestJS and Solidity.</li>
+                    <li>Integrated a zero-knowledge-proof (circom) program with React, and built AWS KMS transaction signing for smart contracts.</li>
+                    <li>Built a crypto-custodian proof of concept and a Polygon ID issuer client in Next.js.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <header>
+                    <h3>Earlier roles</h3>
+                    <p class="job-date">09/2018 – 11/2021</p>
+                </header>
+                <ul>
+                    <li><strong>PT Quanta Coretech Indonesia</strong>, Technical Lead (08/2020 – 11/2021). Led several React and Laravel projects at once.</li>
+                    <li><strong>Lexigo</strong>, Part-Time Software Developer (07/2021 – 11/2021). AEM translation connector, video transcription and editing tools.</li>
+                    <li><strong>Manucentric</strong>, Software Engineer (04/2021 – 07/2021). ASP.NET, MSSQL and React.</li>
+                    <li><strong>BINUS University</strong>, Laboratory Assistant and Operation &amp; System Development (09/2018 – 08/2021). Taught IT courses and built internal lab tools.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="section section-tinted" id="products">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-grid">
-                    <div class="about-image-wrap">
-                        <img src="images/avatar.jpg" alt="Ardiant Utomo" class="about-avatar" width="280" height="280">
+                <h2>Products I'm building</h2>
+
+                <article class="product-lead">
+                    <div>
+                        <h3>Productivy</h3>
+                        <p class="meta">Founder and engineer, 2026 – Present</p>
+                        <p class="product-pitch">Product, engineering, design, QA and business agree on what gets built, and ship the version everyone signed off.</p>
+                        <p><a href="https://productivy.pro" target="_blank" rel="noopener noreferrer">Visit productivy.pro</a></p>
                     </div>
-                    <div class="about-content">
-                        <p class="about-lead">Experienced Software Engineer and Technical Leader with a strong track record of driving complex projects from concept to production.</p>
-                        <p>I specialize in building scalable backend systems, mentoring engineering teams, and aligning technical strategy with business goals. My expertise spans Python, Node.js, Laravel, and cloud-native architectures (AWS, MongoDB).</p>
-                        <div class="about-meta">
-                            <p><strong>Location</strong> Tangerang, Indonesia</p>
-                            <p><strong>Email</strong> <a href="mailto:ardiantutomo@gmail.com">ardiantutomo@gmail.com</a></p>
-                            <p><strong>Phone</strong> <a href="tel:082311933139">082311933139</a></p>
-                            <p><strong>Education</strong> B.Sc. Computer Science, Binus University (Magna cum laude, 3.88/4.00)</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <ul>
+                        <li>Versioned PRDs, specs, tech designs and decision records. A new version resets sign-off.</li>
+                        <li>An AI design check compares a PRD with Figma frames, prototypes or staging pages, and reports what is missing, added or conflicting.</li>
+                        <li>An MCP server lets coding agents read and write specs with per-connection access levels.</li>
+                        <li>Row-level security on every table, AES-256-GCM for integration tokens and AI keys, and an audit log.</li>
+                    </ul>
+                </article>
 
-        <section class="section experience-section" id="experience">
-            <div class="container">
-                <h2 class="section-title">Experience</h2>
-                <div class="timeline">
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">03/2025 – Present</span>
-                            <h3>Fullstack Software Engineer</h3>
-                            <p class="timeline-company">Cinch.sg</p>
-                            <p>B2B service APIs, Sumsub KYC integration, SEO optimization (300% organic traffic increase). Agile/Scrum.</p>
-                        </div>
+                <div class="product-pair">
+                    <article>
+                        <h3>Nalaria</h3>
+                        <p class="meta">2026, Flutter and Flame. In store review.</p>
+                        <p>A coding puzzle game for Indonesian primary school children, aligned with the national Coding &amp; AI curriculum. 20 levels, voice narration and a parent report, with automated tests that verify every level is solvable. No ads, no analytics, no network access.</p>
                     </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">04/2024 – Present</span>
-                            <h3>Lead Backend Engineer (Part-Time)</h3>
-                            <p class="timeline-company">Langaroo</p>
-                            <p>Led engineering for 800K+ users; 40% reliability improvement, MongoDB optimization, release practices, mentoring.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">01/2024 – 03/2025</span>
-                            <h3>Software Engineer</h3>
-                            <p class="timeline-company">Userdata Sdn. Bhd.</p>
-                            <p>FastAPI integration, MySQL/MongoDB for AI analytics, feature estimation with PM.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">11/2024 – 12/2024</span>
-                            <h3>Software Engineer</h3>
-                            <p class="timeline-company">Beringin Artha Sejahtera</p>
-                            <p>Pawn system app: Next.js frontend, Nest.js backend; client coordination and handover.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">07/2024 – 11/2024</span>
-                            <h3>Backend Developer</h3>
-                            <p class="timeline-company">Love Bonito</p>
-                            <p>Middleware (SAP, Magento, POS), chatbot API, service optimization, unit tests, code reviews.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">07/2023 – 07/2024</span>
-                            <h3>Software Engineer</h3>
-                            <p class="timeline-company">TVS Digital</p>
-                            <p>Fintech solution end-to-end, cross-functional leadership, architecture, mentorship, QA collaboration.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">11/2022 – 07/2023</span>
-                            <h3>Senior Software Development Engineer</h3>
-                            <p class="timeline-company">GDP Labs</p>
-                            <p>Blockchain flight insurance (Node.js, Solidity), ZKP + React, AWS KMS demo, crypto custodian PoC, Polygon ID frontend.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">08/2020 – 11/2021</span>
-                            <h3>Technical Lead</h3>
-                            <p class="timeline-company">PT. Quanta Coretech Indonesia</p>
-                            <p>Led dev projects, scope and timelines, hands-on React.js & Laravel, QA and delivery.</p>
-                        </div>
-                    </article>
-                    <article class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">08/2019 – 08/2021</span>
-                            <h3>Operation and System Development</h3>
-                            <p class="timeline-company">BINUS University (LCAS)</p>
-                            <p>Lab maintenance, borrowing web app (React + Laravel), work management tools (React + Express), lab setup.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section projects-section" id="projects">
-            <div class="container">
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Selected work from product and client projects</p>
-                <div class="projects-grid">
-                    <article class="project-card" data-tech="Backend,Scale">
-                        <div class="project-image">
-                            <img src="images/projects/langaroo/langaroo1.png" alt="Langaroo" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Langaroo</h3>
-                            <p>Backend systems for 800K+ users. MongoDB optimization, release management, 40% reliability improvement.</p>
-                            <ul class="project-tags">
-                                <li>Node.js</li><li>MongoDB</li><li>AWS</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Video,Transcription">
-                        <div class="project-image">
-                            <img src="images/projects/scribe/scribe1.jpg" alt="Scribe / Lexigo" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Scribe (Lexigo)</h3>
-                            <p>Web-based video transcription platform with editing, translation, commenting, and sharing. FFMPEG for media.</p>
-                            <ul class="project-tags">
-                                <li>React</li><li>Laravel</li><li>Python</li><li>FFMPEG</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Mobile,Government">
-                        <div class="project-image">
-                            <img src="images/projects/sekarmas/sekarmas.jpg" alt="Sekarmas" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Sekarmas</h3>
-                            <p>Social media–based mobile app for public participation in monitoring government programs.</p>
-                            <ul class="project-tags">
-                                <li>Flutter</li><li>Laravel</li><li>MySQL</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Bot,Reporting">
-                        <div class="project-image">
-                            <img src="images/projects/bot-telegram/telegrambot-2.png" alt="Telegram Bot" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Telegram Bot</h3>
-                            <p>Field reporting bot with web interface for management. Telegram Bot API integration.</p>
-                            <ul class="project-tags">
-                                <li>Laravel</li><li>Telegram API</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Lab,Borrowing">
-                        <div class="project-image">
-                            <img src="images/projects/borrowing/borrowing1.png" alt="Laboratory Borrowing" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Laboratory Borrowing</h3>
-                            <p>BINUS lab equipment borrowing: browse, request, reserve, track history. React + Laravel.</p>
-                            <ul class="project-tags">
-                                <li>React</li><li>Laravel</li><li>MySQL</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Fintech">
-                        <div class="project-image">
-                            <img src="images/projects/tvsc/tvsc1.png" alt="TVS Digital" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>TVS Digital Fintech</h3>
-                            <p>End-to-end fintech solution with cross-functional teams, integration, and QA.</p>
-                            <ul class="project-tags">
-                                <li>Node.js</li><li>React</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="project-card" data-tech="Enterprise">
-                        <div class="project-image">
-                            <img src="images/projects/manucentric/manu1.jpg" alt="Manucentric" loading="lazy">
-                        </div>
-                        <div class="project-body">
-                            <h3>Manucentric</h3>
-                            <p>Backend and frontend for enterprise apps. MSSQL, ASP.NET, React.js.</p>
-                            <ul class="project-tags">
-                                <li>ASP.NET</li><li>MSSQL</li><li>React</li>
-                            </ul>
-                        </div>
+                    <article>
+                        <h3>Famile</h3>
+                        <p class="meta">Founder, 09/2026 – Present. Flutter, Supabase, Cloudflare R2.</p>
+                        <p>A private mobile app for families: albums, notes, timeline, chat, location sharing and reminders. Designed to run at about $25–30 per month at family scale.</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section class="section skills-section" id="skills">
-            <div class="container">
-                <h2 class="section-title">Skills</h2>
-                <div class="skills-lead">
-                    <p><strong>Technical:</strong> Next.js, React, Node.js, PHP, Python, MySQL, MongoDB, Solidity</p>
-                    <p><strong>Leadership:</strong> Technical roadmapping, code review & mentorship, cross-functional communication</p>
-                </div>
-                <div class="skills-bars">
-                    <div class="skillbar" data-percent="95%">
-                        <div class="skillbar-title"><span>Next.js / React</span></div>
-                        <div class="skillbar-bar"></div>
-                        <div class="skill-bar-percent">95%</div>
-                    </div>
-                    <div class="skillbar" data-percent="95%">
-                        <div class="skillbar-title"><span>Node.js</span></div>
-                        <div class="skillbar-bar"></div>
-                        <div class="skill-bar-percent">95%</div>
-                    </div>
-                    <div class="skillbar" data-percent="90%">
-                        <div class="skillbar-title"><span>PHP / Laravel</span></div>
-                        <div class="skillbar-bar"></div>
-                        <div class="skill-bar-percent">90%</div>
-                    </div>
-                    <div class="skillbar" data-percent="85%">
-                        <div class="skillbar-title"><span>MySQL / MongoDB</span></div>
-                        <div class="skillbar-bar"></div>
-                        <div class="skill-bar-percent">85%</div>
-                    </div>
-                    <div class="skillbar" data-percent="75%">
-                        <div class="skillbar-title"><span>Python</span></div>
-                        <div class="skillbar-bar"></div>
-                        <div class="skill-bar-percent">75%</div>
-                    </div>
-                </div>
+        <section class="section container" id="earlier-work">
+            <h2>Earlier project work</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="images/projects/scribe/scribe1.jpg" alt="Lexigo Scribe transcript editor with source and Arabic translation side by side" width="976" height="439" loading="lazy">
+                    <figcaption><strong>Lexigo Scribe</strong> Video transcription, translation and editing. React, Laravel, Python, FFmpeg.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/projects/sekarmas/sekarmas.jpg" alt="Sekarmas app screens" width="1245" height="627" loading="lazy">
+                    <figcaption><strong>Sekarmas</strong> Mobile app for public monitoring of government programs. Flutter, Laravel, MySQL.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/projects/tvsc/tvsc2.png" alt="TVS Digital fintech product" width="1024" height="474" loading="lazy">
+                    <figcaption><strong>TVS Digital</strong> Fintech product integrated with existing systems. Node.js, React.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/projects/bot-telegram/telegrambot-2.png" alt="Web interface for the Telegram reporting bot" width="1919" height="913" loading="lazy">
+                    <figcaption><strong>Telegram reporting bot</strong> Field reports with a web interface for management. Laravel, Telegram API.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/projects/borrowing/borrowing1.png" alt="BINUS laboratory borrowing web app" width="1237" height="454" loading="lazy">
+                    <figcaption><strong>Laboratory borrowing</strong> Browse, request and reserve BINUS lab equipment. React, Laravel, MySQL.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/projects/manucentric/manu1.jpg" alt="Manucentric enterprise app" width="1899" height="956" loading="lazy">
+                    <figcaption><strong>Manucentric</strong> Backend and frontend for enterprise apps. ASP.NET, MSSQL, React.</figcaption>
+                </figure>
             </div>
         </section>
 
-        <section class="section contact-section" id="contact">
-            <div class="container">
-                <h2 class="section-title">Get in Touch</h2>
-                <p class="contact-lead">Open to collaboration and new opportunities.</p>
-                <div class="contact-links">
-                    <a href="https://github.com/ardiantutomo" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub">
-                        <img src="images/github.png" alt="" width="48" height="48"> GitHub
-                    </a>
-                    <a href="https://linkedin.com/in/ardiant-utomo-5a9a5075" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="LinkedIn">
-                        <img src="images/linkedin.png" alt="" width="48" height="48"> LinkedIn
-                    </a>
-                    <a href="mailto:ardiantutomo@gmail.com" class="contact-link" aria-label="Email">
-                        <span class="contact-icon-email"></span> Email
-                    </a>
+        <section class="section section-tinted" id="skills">
+            <div class="container split">
+                <div>
+                    <h2>Skills</h2>
+                    <dl class="skills">
+                        <div><dt>AI-native engineering</dt><dd>Claude Code, Cursor, AGENTS.md, reusable agent skills, MCP servers, LLM integrations</dd></div>
+                        <div><dt>Quality and leadership</dt><dd>Code review, release management, architecture guidelines, design docs, mentoring</dd></div>
+                        <div><dt>Backend</dt><dd>Go, Node.js (Express, NestJS), Python (FastAPI), PHP (Laravel), REST API design</dd></div>
+                        <div><dt>Frontend and mobile</dt><dd>Next.js, React, Flutter, Flame</dd></div>
+                        <div><dt>Data</dt><dd>MySQL, MongoDB, PostgreSQL, Prisma, Supabase</dd></div>
+                        <div><dt>Cloud and delivery</dt><dd>AWS, Vercel, Cloudflare R2, Terraform, GitHub Actions</dd></div>
+                        <div><dt>Observability</dt><dd>Sentry, Datadog, Grafana, New Relic</dd></div>
+                        <div><dt>Security and payments</dt><dd>Clerk, Sumsub KYC, Very Good Security, AWS KMS</dd></div>
+                        <div><dt>Web3</dt><dd>Solidity, zero-knowledge proofs (circom), Polygon ID</dd></div>
+                    </dl>
+                </div>
+                <div class="education">
+                    <h2>Education</h2>
+                    <h3>Master of Computer Science</h3>
+                    <p class="meta">BINUS University, GPA 3.97 / 4.00</p>
+                    <p>Thesis completed, graduation expected April–May 2027. The thesis covers emotion recognition in Indonesian e-commerce product reviews, and a paper on the model has been submitted to ICIMTech.</p>
+                    <h3>Bachelor of Computer Science</h3>
+                    <p class="meta">BINUS University, 2021</p>
+                    <p>Magna cum laude, GPA 3.88 / 4.00.</p>
+                    <h3>Certifications</h3>
+                    <p>Scrum Foundation Professional Certificate, CertiProf, 2020.<br>AWS Cloud Practitioner Essentials, Dicoding, 2021.</p>
+                    <h3>Languages</h3>
+                    <p>Indonesian (native), English (professional working proficiency).</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <p>Made with care by Ardiant Utomo</p>
-        </div>
+    <footer class="section container contact" id="contact">
+        <h2>Contact</h2>
+        <p class="contact-email"><a href="mailto:ardiantutomo@gmail.com">ardiantutomo@gmail.com</a></p>
+        <ul class="contact-links">
+            <li><a href="tel:+6282311933139">+62 823-1193-3139</a></li>
+            <li><a href="https://github.com/ardiantutomo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/ardiant-utomo-5a9a5075" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
     </footer>
-
-    <script src="js/index.js"></script>
 </body>
 </html>
