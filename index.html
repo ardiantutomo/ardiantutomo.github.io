@@ -8,7 +8,7 @@
     <title>Ardiant Utomo | Senior Software Engineer & Technical Lead</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
@@ -29,54 +29,71 @@
 
     <main id="main">
         <section class="container hero" id="home">
-            <div class="hero-text">
-                <h1>Ardiant Utomo</h1>
-                <p class="hero-role">Senior software engineer and technical lead</p>
-                <p class="hero-summary">I have spent 6+ years shipping and owning production web systems. I write production code with AI coding agents every day, and put equal effort into the guardrails that stop fast output from becoming code nobody understands.</p>
+            <p class="hero-id"><strong>Ardiant Utomo</strong> Senior software engineer and technical lead</p>
+            <img src="images/avatar.jpg" alt="Portrait of Ardiant Utomo" class="hero-photo" width="472" height="709" fetchpriority="high">
+            <div class="hero-body">
+                <h1>Fast with AI.<br> Strict about what ships.</h1>
+                <p class="hero-summary">I write production code with AI coding agents every day, and put equal effort into the guardrails that stop fast output from becoming code nobody understands.</p>
                 <p class="hero-actions">
                     <a href="mailto:ardiantutomo@gmail.com" class="button">Email me</a>
-                    <a href="#experience">See my experience</a>
+                    <a href="#impact">See what changed</a>
                 </p>
                 <p class="hero-location">Tangerang, Indonesia. Working remotely, GMT+7.</p>
             </div>
-            <img src="images/avatar.jpg" alt="Portrait of Ardiant Utomo" class="hero-photo" width="472" height="709" fetchpriority="high">
+            <ul class="proof">
+                <li><a href="#experience"><strong>6+ years</strong> shipping and owning production web systems</a></li>
+                <li><a href="#langaroo"><strong>800K+ users</strong> on the systems my team stabilised at Langaroo</a></li>
+                <li><a href="#cinch"><strong>300% more</strong> organic traffic after SEO and speed work at Cinch.sg</a></li>
+            </ul>
         </section>
 
         <section class="section section-tinted" id="impact">
             <div class="container">
                 <h2>Selected impact</h2>
-                <p class="section-intro">What was wrong, what I changed, and what came of it.</p>
+                <p class="section-intro">The result first, then what was wrong and what I changed.</p>
 
-                <article class="case">
-                    <h3>Stabilising production for 800K+ users <span>Langaroo</span></h3>
+                <article class="case case-lead">
+                    <div>
+                        <p class="case-topic">Langaroo, production for 800K+ users</p>
+                        <h3>Reliability up 40%</h3>
+                        <p>Less downtime and faster release cycles.</p>
+                    </div>
                     <dl>
                         <div><dt>Before</dt><dd>Unstable production, with no shared release process or architecture rules.</dd></div>
-                        <div><dt>Change</dt><dd>Release management, architecture guidelines, and API, security and deployment standards. MongoDB schema, query and index work with MongoDB consultants.</dd></div>
-                        <div class="case-result"><dt>Result</dt><dd>Reliability up 40%, less downtime and faster release cycles.</dd></div>
+                        <div><dt>What I changed</dt><dd>Release management, architecture guidelines, and API, security and deployment standards. MongoDB schema, query and index work with MongoDB consultants.</dd></div>
                     </dl>
                 </article>
                 <article class="case">
-                    <h3>Seed data drifting between environments <span>Jexapro</span></h3>
+                    <div>
+                        <p class="case-topic">Jexapro, seed data</p>
+                        <h3>Drift caught before deploy</h3>
+                        <p>Data changes are reviewable and repeatable.</p>
+                    </div>
                     <dl>
                         <div><dt>Before</dt><dd>Edits to already-applied seeds caused recurring checksum failures in CI.</dd></div>
-                        <div><dt>Change</dt><dd>A checksum-guarded seed runner. Applied seeds are immutable, and every change ships as a new seed.</dd></div>
-                        <div class="case-result"><dt>Result</dt><dd>Data changes are reviewable and repeatable, and drift is caught before deploy.</dd></div>
+                        <div><dt>What I changed</dt><dd>A checksum-guarded seed runner. Applied seeds are immutable, and every change ships as a new seed.</dd></div>
                     </dl>
                 </article>
                 <article class="case">
-                    <h3>AI agents working without context <span>Jexapro</span></h3>
+                    <div>
+                        <p class="case-topic">Jexapro, AI agents</p>
+                        <h3>Agents start with the team's rules</h3>
+                        <p>The recurring task follows one reviewed procedure.</p>
+                    </div>
                     <dl>
                         <div><dt>Before</dt><dd>Setup, database quirks and deploy rules were rediscovered every session.</dd></div>
-                        <div><dt>Change</dt><dd>AGENTS.md with setup, gotchas and module boundaries, plus a reusable Claude Code skill for a recurring porting task.</dd></div>
-                        <div class="case-result"><dt>Result</dt><dd>Agents start with the team's rules, and the recurring task follows one reviewed procedure.</dd></div>
+                        <div><dt>What I changed</dt><dd>AGENTS.md with setup, gotchas and module boundaries, plus a reusable Claude Code skill for a recurring porting task.</dd></div>
                     </dl>
                 </article>
                 <article class="case">
-                    <h3>Performance and maintenance load <span>Cinch.sg</span></h3>
+                    <div>
+                        <p class="case-topic">Cinch.sg, performance and maintenance</p>
+                        <h3>Faster responses, lower cost</h3>
+                        <p>Less code to maintain, too.</p>
+                    </div>
                     <dl>
                         <div><dt>Before</dt><dd>No caching on key B2C services, with in-house auth and a third-party flag service to maintain.</dd></div>
-                        <div><dt>Change</dt><dd>Caching on key services. Clerk replaced in-house auth, and Vercel Flags replaced LaunchDarkly.</dd></div>
-                        <div class="case-result"><dt>Result</dt><dd>Lower infrastructure cost, faster responses and less code to maintain.</dd></div>
+                        <div><dt>What I changed</dt><dd>Caching on key services. Clerk replaced in-house auth, and Vercel Flags replaced LaunchDarkly.</dd></div>
                     </dl>
                 </article>
 
@@ -90,13 +107,14 @@
 
         <section class="section container" id="experience">
             <h2>Experience</h2>
+            <p class="section-intro">My three current roles are open. Select any other role for details.</p>
 
-            <article class="job">
-                <header>
+            <details class="job" id="cinch" open>
+                <summary>
                     <h3>Cinch.sg</h3>
-                    <p>Fullstack Software Engineer</p>
-                    <p class="job-date">03/2025 – Present</p>
-                </header>
+                    <span>Fullstack Software Engineer</span>
+                    <span class="job-date">03/2025 – Present</span>
+                </summary>
                 <ul>
                     <li>Migrated PHP services to Go with AI assistance, reviewing generated code for behaviour parity before release.</li>
                     <li>Built B2B and B2C service APIs for partner integrations, including KYC onboarding through Sumsub.</li>
@@ -104,13 +122,13 @@
                     <li>Led delivery of order tracing across engineering, product and design, shipped on time.</li>
                     <li>Improved homepage SEO and page speed, increasing organic traffic by 300%.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job" open>
+                <summary>
                     <h3>Jexapro</h3>
-                    <p>Software Engineer, consultant</p>
-                    <p class="job-date">09/2025 – Present</p>
-                </header>
+                    <span>Software Engineer, consultant</span>
+                    <span class="job-date">09/2025 – Present</span>
+                </summary>
                 <div>
                     <p>Athlete recruiting and performance platform for a US client.</p>
                     <ul>
@@ -120,76 +138,77 @@
                         <li>Fix production bugs at the shared root cause, and ship hotfixes as small, reviewable diffs.</li>
                     </ul>
                 </div>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job" id="langaroo" open>
+                <summary>
                     <h3>Langaroo</h3>
-                    <p>Lead Backend Engineer, part-time</p>
-                    <p class="job-date">04/2024 – Present</p>
-                </header>
+                    <span>Lead Backend Engineer, part-time</span>
+                    <span class="job-date">04/2024 – Present</span>
+                </summary>
                 <ul>
                     <li>Led a cross-functional team stabilising production systems for 800K+ users.</li>
                     <li>Optimised MongoDB queries and indexes for peak traffic.</li>
                     <li>Led migration of legacy backend code to a maintainable modern stack.</li>
                     <li>Mentored junior engineers through code review and regular knowledge-sharing sessions.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job">
+                <summary>
                     <h3>Love Bonito</h3>
-                    <p>Backend Developer</p>
-                    <p class="job-date">07/2024 – 11/2024</p>
-                </header>
+                    <span>Backend Developer</span>
+                    <span class="job-date">07/2024 – 11/2024</span>
+                </summary>
                 <ul>
                     <li>Maintained middleware between SAP, Magento, POS and internal services, and built the data API behind the chatbot.</li>
                     <li>Refactored internal services, raised unit test coverage and reviewed teammates' code.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job">
+                <summary>
                     <h3>Userdata Sdn. Bhd.</h3>
-                    <p>Software Engineer, project</p>
-                    <p class="job-date">01/2024 – 03/2025</p>
-                </header>
+                    <span>Software Engineer, project</span>
+                    <span class="job-date">01/2024 – 03/2025</span>
+                </summary>
                 <ul>
                     <li>Built a FastAPI service unifying several applications, and designed MySQL and MongoDB storage for AI-engine analytics.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job">
+                <summary>
                     <h3>TVS Digital</h3>
-                    <p>Software Engineer</p>
-                    <p class="job-date">07/2023 – 07/2024</p>
-                </header>
+                    <span>Software Engineer</span>
+                    <span class="job-date">07/2023 – 07/2024</span>
+                </summary>
                 <ul>
                     <li>Led a cross-functional team building a fintech product integrated with existing systems.</li>
                     <li>Resolved architectural bottlenecks, mentored engineers, ran code reviews and set test plans with QA.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job">
+                <summary>
                     <h3>GDP Labs</h3>
-                    <p>Senior Software Development Engineer</p>
-                    <p class="job-date">11/2021 – 07/2023</p>
-                </header>
+                    <span>Senior Software Development Engineer</span>
+                    <span class="job-date">11/2021 – 07/2023</span>
+                </summary>
                 <ul>
                     <li>Built and maintained the backend of a blockchain flight-insurance product with Node.js, NestJS and Solidity.</li>
                     <li>Integrated a zero-knowledge-proof (circom) program with React, and built AWS KMS transaction signing for smart contracts.</li>
                     <li>Built a crypto-custodian proof of concept and a Polygon ID issuer client in Next.js.</li>
                 </ul>
-            </article>
-            <article class="job">
-                <header>
+            </details>
+            <details class="job">
+                <summary>
                     <h3>Earlier roles</h3>
-                    <p class="job-date">09/2018 – 11/2021</p>
-                </header>
+                    <span>Technical lead, developer, lab assistant</span>
+                    <span class="job-date">09/2018 – 11/2021</span>
+                </summary>
                 <ul>
                     <li><strong>PT Quanta Coretech Indonesia</strong>, Technical Lead (08/2020 – 11/2021). Led several React and Laravel projects at once.</li>
                     <li><strong>Lexigo</strong>, Part-Time Software Developer (07/2021 – 11/2021). AEM translation connector, video transcription and editing tools.</li>
                     <li><strong>Manucentric</strong>, Software Engineer (04/2021 – 07/2021). ASP.NET, MSSQL and React.</li>
                     <li><strong>BINUS University</strong>, Laboratory Assistant and Operation &amp; System Development (09/2018 – 08/2021). Taught IT courses and built internal lab tools.</li>
                 </ul>
-            </article>
+            </details>
         </section>
 
         <section class="section section-tinted" id="products">
@@ -228,29 +247,30 @@
 
         <section class="section container" id="earlier-work">
             <h2>Earlier project work</h2>
+            <p class="section-intro">Select a screenshot to see it full size.</p>
             <div class="gallery">
                 <figure>
-                    <img src="images/projects/scribe/scribe1.jpg" alt="Lexigo Scribe transcript editor with source and Arabic translation side by side" width="976" height="439" loading="lazy">
+                    <a href="images/projects/scribe/scribe1.jpg" target="_blank" rel="noopener"><img src="images/projects/scribe/scribe1.jpg" alt="Lexigo Scribe transcript editor with source and Arabic translation side by side" width="976" height="439" loading="lazy"></a>
                     <figcaption><strong>Lexigo Scribe</strong> Video transcription, translation and editing. React, Laravel, Python, FFmpeg.</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/projects/sekarmas/sekarmas.jpg" alt="Sekarmas app screens" width="1245" height="627" loading="lazy">
+                    <a href="images/projects/sekarmas/sekarmas.jpg" target="_blank" rel="noopener"><img src="images/projects/sekarmas/sekarmas.jpg" alt="Sekarmas app screens" width="1245" height="627" loading="lazy"></a>
                     <figcaption><strong>Sekarmas</strong> Mobile app for public monitoring of government programs. Flutter, Laravel, MySQL.</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/projects/tvsc/tvsc2.png" alt="TVS Digital fintech product" width="1024" height="474" loading="lazy">
+                    <a href="images/projects/tvsc/tvsc2.png" target="_blank" rel="noopener"><img src="images/projects/tvsc/tvsc2.png" alt="TVS Digital fintech product" width="1024" height="474" loading="lazy"></a>
                     <figcaption><strong>TVS Digital</strong> Fintech product integrated with existing systems. Node.js, React.</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/projects/bot-telegram/telegrambot-2.png" alt="Web interface for the Telegram reporting bot" width="1919" height="913" loading="lazy">
+                    <a href="images/projects/bot-telegram/telegrambot-2.png" target="_blank" rel="noopener"><img src="images/projects/bot-telegram/telegrambot-2.png" alt="Web interface for the Telegram reporting bot" width="1919" height="913" loading="lazy"></a>
                     <figcaption><strong>Telegram reporting bot</strong> Field reports with a web interface for management. Laravel, Telegram API.</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/projects/borrowing/borrowing1.png" alt="BINUS laboratory borrowing web app" width="1237" height="454" loading="lazy">
+                    <a href="images/projects/borrowing/borrowing1.png" target="_blank" rel="noopener"><img src="images/projects/borrowing/borrowing1.png" alt="BINUS laboratory borrowing web app" width="1237" height="454" loading="lazy"></a>
                     <figcaption><strong>Laboratory borrowing</strong> Browse, request and reserve BINUS lab equipment. React, Laravel, MySQL.</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/projects/manucentric/manu1.jpg" alt="Manucentric enterprise app" width="1899" height="956" loading="lazy">
+                    <a href="images/projects/manucentric/manu1.jpg" target="_blank" rel="noopener"><img src="images/projects/manucentric/manu1.jpg" alt="Manucentric enterprise app" width="1899" height="956" loading="lazy"></a>
                     <figcaption><strong>Manucentric</strong> Backend and frontend for enterprise apps. ASP.NET, MSSQL, React.</figcaption>
                 </figure>
             </div>
@@ -290,13 +310,41 @@
     </main>
 
     <footer class="section container contact" id="contact">
-        <h2>Contact</h2>
-        <p class="contact-email"><a href="mailto:ardiantutomo@gmail.com">ardiantutomo@gmail.com</a></p>
+        <h2>Need someone to own it in production?</h2>
+        <p class="contact-email">
+            <a href="mailto:ardiantutomo@gmail.com">ardiantutomo@gmail.com</a>
+            <button type="button" id="copy-email" aria-live="polite" hidden>Copy email</button>
+        </p>
         <ul class="contact-links">
             <li><a href="tel:+6282311933139">+62 823-1193-3139</a></li>
             <li><a href="https://github.com/ardiantutomo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
             <li><a href="https://linkedin.com/in/ardiant-utomo-5a9a5075" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
     </footer>
+
+    <script>
+        // Mark the section being read in the nav
+        const links = new Map([...document.querySelectorAll('.nav-links a')].map(a => [a.hash.slice(1), a]));
+        const spy = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
+            const link = links.get(target.id);
+            if (isIntersecting) link.setAttribute('aria-current', 'true');
+            else link.removeAttribute('aria-current');
+        }), { rootMargin: '-30% 0px -69%' });
+        links.forEach((_, id) => spy.observe(document.getElementById(id)));
+
+        const copy = document.getElementById('copy-email');
+        if (navigator.clipboard) {
+            copy.hidden = false;
+            copy.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText('ardiantutomo@gmail.com');
+                    copy.textContent = 'Copied';
+                } catch {
+                    copy.textContent = 'Copy failed, select the address';
+                }
+                setTimeout(() => { copy.textContent = 'Copy email'; }, 2500);
+            });
+        }
+    </script>
 </body>
 </html>
